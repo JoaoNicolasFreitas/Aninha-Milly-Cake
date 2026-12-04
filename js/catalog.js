@@ -1,0 +1,335 @@
+export const STORE_INFO = {
+  brandName: 'Aninha & Milly Confeitaria',
+  shortName: 'Aninha & Milly',
+  nickname: 'Casa Rosa',
+  handle: '@aninhamillycake',
+  slogan: 'O sabor que abraça, o carinho que fica!',
+  secondaryTagline: 'Fatias que encantam, momentos que ficam!',
+  address: 'Av. Getúlio Vargas, 4ª travessa, 05 — Centro',
+  cityState: 'Conceição do Jacuípe, BA',
+  mapsUrl:
+    'https://www.google.com/maps/search/?api=1&query=Av.+Get%C3%BAlio+Vargas,+Conceicao+do+Jacuipe+-+BA',
+  yoogaUrl: 'https://delivery.yooga.app/aninhamillycake',
+  instagramUrl: 'https://www.instagram.com/aninhamillycake/',
+  whatsappPhone: '5575981045406',
+  whatsappDisplay: '(75) 98104-5406',
+  logoUrl: 'https://cdn-production.yooga.com.br/642e5ccc0529bbc1d7a0625803b1f200.jpeg',
+  pickupEstimate: 'Retirada na Casa Rosa em cerca de 30 min (grátis)',
+  paymentMethods: ['Dinheiro', 'Cartão de Crédito', 'Cartão de Débito'],
+  schedule: [
+    { days: 'Terça a Sábado', hours: '13:00 às 19:00' },
+    { days: 'Domingo', hours: '12:00 às 19:00' },
+    { days: 'Segunda-feira', hours: 'Fechado' },
+  ],
+  pillars: [
+    {
+      title: 'Encomende com antecedência',
+      detail: 'Planejamos cada detalhe do tema, recheio e entrega com calma.',
+    },
+    {
+      title: 'Embalagem exclusiva',
+      detail: 'Caixas e laços de cetim rosa feitos para encantar na hora de presentear.',
+    },
+    {
+      title: 'Feito artesanalmente',
+      detail: 'Massas fofinhas, recheios cremosos e salgados assados com carinho.',
+    },
+    {
+      title: 'Ingredientes frescos',
+      detail: 'Morangos selecionados, Leite Ninho e chocolate de verdade em cada receita.',
+    },
+    {
+      title: 'Retirada ou entrega',
+      detail: 'Retire na Casa Rosa ou receba no endereço em Conceição do Jacuípe.',
+    },
+  ],
+};
+
+export const CATEGORIES = [
+  { id: 'todos', label: 'Todos' },
+  { id: 'mini-vulcao', label: 'Mini Vulcão' },
+  { id: 'salgados', label: 'Salgados & Sonhos' },
+  { id: 'congelados', label: 'Kits Congelados' },
+  { id: 'bebidas', label: 'Bebidas' },
+];
+
+export const MENU_ITEMS = [
+  // Mini Vulcão
+  {
+    id: 'vulcao-ninho-nutella',
+    name: 'Mini Vulcão Ninho com Nutella',
+    category: 'mini-vulcao',
+    price: 16.0,
+    badge: 'Mais pedido',
+    description: 'Bolinho fofinho com vulcão generoso de creme de Leite Ninho e cobertura de Nutella.',
+    image: 'https://cdn-production.yooga.com.br/2cfb33a614e625acd87891f75639739f.jpeg',
+  },
+  {
+    id: 'vulcao-ninho-morango',
+    name: 'Mini Vulcão Ninho com Geleia de Morango',
+    category: 'mini-vulcao',
+    price: 16.0,
+    badge: 'Artesanal',
+    description: 'Creme aveludado de Ninho contrastado com geleia artesanal de morangos frescos.',
+    image: 'https://cdn-production.yooga.com.br/2005e3a180dd6c7b416f3bf465eb6456.jpeg',
+  },
+  {
+    id: 'vulcao-mesclado',
+    name: 'Mini Vulcão Mesclado',
+    category: 'mini-vulcao',
+    price: 16.0,
+    badge: null,
+    description: 'Encontro perfeito entre brigadeiro cremoso de chocolate e creme de Leite Ninho.',
+    image: 'https://cdn-production.yooga.com.br/d8a67c91cb1845ee2ff07a2924eab91e.jpeg',
+  },
+  {
+    id: 'vulcao-ninho-maracuja',
+    name: 'Mini Vulcão Ninho com Geleia de Maracujá',
+    category: 'mini-vulcao',
+    price: 16.0,
+    badge: null,
+    description: 'Equilíbrio leve entre o doce do Ninho e o toque cítrico da geleia de maracujá.',
+    image: 'https://cdn-production.yooga.com.br/e6278d72f19195d68e4d54a1ff4c145e.jpeg',
+  },
+
+  // Salgados & Sonhos
+  {
+    id: 'empadao-gratinado',
+    name: 'Empadão Gratinado',
+    category: 'salgados',
+    price: 15.0,
+    badge: 'Favorito',
+    description: 'Massa amanteigada que derrete na boca, recheio suculento e queijo gratinado.',
+    image: 'https://cdn-production.yooga.com.br/7076a571e508dd3fe8fd5914cf65b4e8.jpeg',
+  },
+  {
+    id: 'kit-paozinho-10',
+    name: 'Kit de Pãozinho (10 un)',
+    category: 'salgados',
+    price: 20.0,
+    badge: 'Para dividir',
+    description: 'Dez pãozinhos delícia macios e fresquinhos para o café da tarde ou comemorações.',
+    image: 'https://cdn-production.yooga.com.br/d51537809cbe7c02db6e7a0f4faa9774.jpeg',
+  },
+  {
+    id: 'empada-frango',
+    name: 'Empada de Frango',
+    category: 'salgados',
+    price: 10.0,
+    badge: null,
+    description: 'Empada individual bem recheada com frango temperado da casa.',
+    image: 'https://cdn-production.yooga.com.br/26c7a16511a9be07992cfe273e8f2311.jpeg',
+  },
+  {
+    id: 'hamburguer-forno',
+    name: 'Hambúrguer de Forno',
+    category: 'salgados',
+    price: 8.0,
+    badge: null,
+    description: 'Massa leve assada no ponto certo com hambúrguer e queijo derretido.',
+    image: 'https://cdn-production.yooga.com.br/90b9be05154348f7e7e9cc64dc7fb9a6.jpeg',
+  },
+  {
+    id: 'esfirra-frango',
+    name: 'Esfirra de Frango',
+    category: 'salgados',
+    price: 8.0,
+    badge: null,
+    description: 'Esfirra fechada macia, dourada e recheada com frango bem temperado.',
+    image: 'https://cdn-production.yooga.com.br/a4a5792be106da8ea30a58e602c0b027.jpeg',
+  },
+  {
+    id: 'bauru-frango',
+    name: 'Bauru de Frango',
+    category: 'salgados',
+    price: 8.0,
+    badge: null,
+    description: 'Salgado assado tradicional com frango, queijo e toque de tomate.',
+    image: null,
+  },
+  {
+    id: 'enroladinho-queijo-presunto',
+    name: 'Enroladinho de Queijo e Presunto',
+    category: 'salgados',
+    price: 8.0,
+    badge: null,
+    description: 'Clássico da vitrine: massa fofinha assada com queijo e presunto.',
+    image: null,
+  },
+  {
+    id: 'sonho-goiabada',
+    name: 'Sonho de Goiabada',
+    category: 'salgados',
+    price: 8.0,
+    badge: null,
+    description: 'Massa leve passada no açúcar com recheio cremoso de goiabada.',
+    image: 'https://cdn-production.yooga.com.br/48d6b3cca1fd747f5cdb5482024e95a0.jpeg',
+  },
+  {
+    id: 'sonho-doce-leite',
+    name: 'Sonho de Doce de Leite',
+    category: 'salgados',
+    price: 8.0,
+    badge: null,
+    description: 'Sonho macio recheado generosamente com doce de leite cremoso.',
+    image: 'https://cdn-production.yooga.com.br/6d60d09d68368b343e66f89fc87fcaee.jpeg',
+  },
+
+  // Kits Congelados
+  {
+    id: 'kit-bolinha-queijo',
+    name: 'Bolinha de Queijo Congelada (20 un)',
+    category: 'congelados',
+    price: 32.0,
+    badge: 'Pronto para fritar',
+    description: 'Pacote com 20 bolinhas de queijo artesanais para preparar quentinhas em casa.',
+    image: null,
+  },
+  {
+    id: 'kit-bolinha-pizza',
+    name: 'Bolinha de Pizza Congelada (20 un)',
+    category: 'congelados',
+    price: 32.0,
+    badge: 'Pronto para fritar',
+    description: 'Pacote com 20 bolinhas sabor pizza com queijo, presunto e orégano.',
+    image: 'https://cdn-production.yooga.com.br/0266ccca8a916c371eec8ab06cd87553.jpeg',
+  },
+
+  // Bebidas
+  {
+    id: 'suco-morango',
+    name: 'Suco Natural de Morango',
+    category: 'bebidas',
+    price: 3.0,
+    badge: null,
+    description: 'Refrescante e geladinho para acompanhar seu salgado ou fatia.',
+    image: null,
+  },
+  {
+    id: 'agua-500ml',
+    name: 'Água Mineral 500ml',
+    category: 'bebidas',
+    price: 3.0,
+    badge: null,
+    description: 'Água mineral sem gás gelada.',
+    image: null,
+  },
+  {
+    id: 'guarana-lata',
+    name: 'Guaraná Antarctica 350ml',
+    category: 'bebidas',
+    price: 6.0,
+    badge: null,
+    description: 'Lata 350ml bem gelada.',
+    image: null,
+  },
+  {
+    id: 'fanta-lata',
+    name: 'Fanta Laranja 350ml',
+    category: 'bebidas',
+    price: 6.0,
+    badge: null,
+    description: 'Lata 350ml bem gelada.',
+    image: null,
+  },
+  {
+    id: 'schweppes-zero',
+    name: 'Schweppes Citrus Zero 350ml',
+    category: 'bebidas',
+    price: 6.0,
+    badge: null,
+    description: 'Lata 350ml zero açúcar.',
+    image: null,
+  },
+  {
+    id: 'kuat-lata',
+    name: 'Kuat 350ml',
+    category: 'bebidas',
+    price: 6.0,
+    badge: null,
+    description: 'Lata 350ml bem gelada.',
+    image: null,
+  },
+];
+
+export const SIGNATURE_HIGHLIGHTS = [
+  {
+    id: 'bolos-decorados',
+    title: 'Bolos Decorados sob Encomenda',
+    subtitle: 'Porque momentos especiais merecem bolos especiais',
+    description:
+      'Bolos altos em chantininho liso ou espatulado, mini bolos vintage com laços de cetim e personalização completa para aniversários, chás e datas marcantes.',
+    image: 'assets/hero-casa-rosa.jpg',
+    actionLabel: 'Encomendar bolo',
+    presetOrder: {
+      type: 'Bolo Decorado',
+      size: '20 a 25 pessoas',
+      flavor: 'Ninho com Morango',
+    },
+  },
+  {
+    id: 'festival-fatias',
+    title: 'Festival de Fatias',
+    subtitle: 'Fatias que encantam, momentos que ficam',
+    description:
+      'Nossas famosas fatias altas e super recheadas que lotam a Casa Rosa e também viajam para eventos especiais na região.',
+    image: 'assets/festival-fatias.jpg',
+    actionLabel: 'Consultar sabores do dia',
+    presetOrder: {
+      type: 'Fatias & Doces Gourmet',
+      size: 'Individual / Para dividir',
+      flavor: 'Brigadeiro Gourmet com Ninho',
+    },
+  },
+  {
+    id: 'cestas-comemorativas',
+    title: 'Cestas & Presentes da Casa Rosa',
+    subtitle: 'Embalagem exclusiva com laço de cetim',
+    description:
+      'Cestas montadas com mini bolo, pãozinhos, empadão, docinhos gourmet, frutas e flores desidratadas — além dos sazonais como Morango do Amor e Fondue Doce.',
+    image: 'assets/cesta-comemorativa.jpg',
+    actionLabel: 'Montar cesta presente',
+    presetOrder: {
+      type: 'Cesta Comemorativa',
+      size: 'Presente completo',
+      flavor: 'Misto / A combinar',
+    },
+  },
+];
+
+export const DELIVERY_ZONES = [
+  { area: 'Retirada na Casa Rosa', fee: 0, note: 'Pronto em ~30 min' },
+  { area: 'Centro', fee: 6.0, note: 'Conceição do Jacuípe' },
+  { area: 'Beco da Carniça', fee: 6.0, note: 'Conceição do Jacuípe' },
+  { area: '7 de Setembro', fee: 7.0, note: 'Conceição do Jacuípe' },
+  { area: 'Caiçara', fee: 7.0, note: 'Conceição do Jacuípe' },
+  { area: 'Guedes e demais bairros', fee: 7.0, note: 'Conceição do Jacuípe' },
+];
+
+export const ORDER_OPTIONS = {
+  types: [
+    'Bolo Decorado',
+    'Mini Bolo Comemorativo',
+    'Cesta Comemorativa',
+    'Fatias & Doces Gourmet',
+    'Kit Salgados para Festa',
+  ],
+  sizes: [
+    '10 a 15 pessoas',
+    '20 a 25 pessoas',
+    '30 ou mais pessoas',
+    'Presente completo',
+    'Individual / Para dividir',
+  ],
+  flavors: [
+    'Ninho com Nutella',
+    'Ninho com Morango',
+    'Brigadeiro Gourmet com Ninho',
+    'Ninho com Geleia de Maracujá',
+    'Misto / A combinar',
+  ],
+  deliveryModes: [
+    'Retirada na Casa Rosa',
+    'Delivery em Conceição do Jacuípe',
+  ],
+};

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aninha &amp; Milly Confeitaria — Bolos, Doces e Salgados em Conceição do Jacuípe</title>
+    <meta
+      name="description"
+      content="A Casa Rosa em Conceição do Jacuípe (BA). Bolos decorados sob encomenda, Festival de Fatias, Mini Vulcão, salgados artesanais, sonhos e cestas comemorativas."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ec3b83'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23ffffff'%3EAM%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ribbon-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#topo" class="brand-link" aria-label="Aninha e Milly Confeitaria, início">
+          <img
+            id="header-logo"
+            class="brand-logo"
+            src="https://cdn-production.yooga.com.br/642e5ccc0529bbc1d7a0625803b1f200.jpeg"
+            alt="Logo Aninha e Milly Confeitaria"
+            width="50"
+            height="50"
+          />
+          <span class="brand-text">
+            <span class="brand-name">Aninha &amp; Milly</span>
+            <span class="brand-sub">Confeitaria • Casa Rosa</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navegação principal">
+          <a href="#destaques">Destaques</a>
+          <a href="#cardapio">Cardápio</a>
+          <a href="#encomendas">Encomendas</a>
+          <a href="#visite">Casa Rosa</a>
+        </nav>
+
+        <div class="header-actions">
+          <span id="store-status-pill" class="status-pill" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="store-status-text">Carregando horário</span>
+          </span>
+          <a
+            class="btn btn-primary btn-sm"
+            href="https://delivery.yooga.app/aninhamillycake"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pedir no Yooga
+          </a>
+          <button
+            id="mobile-menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+            aria-label="Abrir menu de navegação"
+          >
+            ☰
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-drawer" class="mobile-drawer" aria-label="Menu mobile">
+        <a href="#destaques">Destaques</a>
+        <a href="#cardapio">Cardápio do dia</a>
+        <a href="#encomendas">Encomendas</a>
+        <a href="#visite">Onde fica a Casa Rosa</a>
+      </nav>
+    </header>
+
+    <main id="topo">
+      <!-- Hero -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="hero-location">A Casa Rosa em Conceição do Jacuípe, BA</span>
+            <h1>O sabor que abraça, o carinho que fica</h1>
+            <p class="hero-lead">
+              Bolos decorados em chantininho, fatias recheadas, Mini Vulcão de Leite Ninho,
+              salgados fresquinhos e cestas feitas com cuidado artesanal todos os dias.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#cardapio">Ver cardápio do dia</a>
+              <a class="btn btn-secondary" href="#encomendas">Encomendar bolo ou cesta</a>
+            </div>
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <strong id="hero-status-headline">Terça a Sábado, 13h às 19h</strong>
+                <span id="hero-status-sub">Domingo abrimos às 12h (Segunda fechado)</span>
+              </div>
+              <div class="hero-meta-item">
+                <strong>Av. Getúlio Vargas, 4ª travessa, 05</strong>
+                <span>Centro, Conceição do Jacuípe</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-frame" style="margin: 0">
+              <img
+                src="assets/hero-casa-rosa.jpg"
+                alt="Bolo artesanal decorado em chantininho rosa e branco com laços de cetim e morangos frescos na bancada da Casa Rosa"
+                width="490"
+                height="653"
+              />
+            </figure>
+            <aside class="hero-inset" aria-label="Destaque do delivery">
+              <img
+                src="https://cdn-production.yooga.com.br/2cfb33a614e625acd87891f75639739f.jpeg"
+                alt="Mini Vulcão Ninho com Nutella da Aninha e Milly"
+                width="66"
+                height="66"
+              />
+              <div>
+                <span class="hero-inset-title">Mini Vulcão Ninho com Nutella</span>
+                <span class="hero-inset-price">R$ 16,00 no delivery</span>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Highlights -->
+      <section id="destaques" class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Especialidades da Casa Rosa</h2>
+              <p>
+                Além do cardápio de pronta entrega, preparamos bolos personalizados, eventos de
+                fatias e presentes exclusivos que marcam cada celebração.
+              </p>
+            </div>
+            <a
+              class="btn btn-secondary btn-sm"
+              href="https://www.instagram.com/aninhamillycake/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver galeria no Instagram
+            </a>
+          </div>
+
+          <div id="highlights-container" class="highlights-grid"></div>
+        </div>
+      </section>
+
+      <!-- Daily Menu -->
+      <section id="cardapio" class="section section-blush">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Cardápio do dia</h2>
+              <p>
+                Sabores fresquinhos disponíveis para retirada na Casa Rosa ou delivery em
+                Conceição do Jacuípe pelo Yooga.
+              </p>
+            </div>
+            <a
+              class="btn btn-primary"
+              href="https://delivery.yooga.app/aninhamillycake"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Fazer pedido no Yooga
+            </a>
+          </div>
+
+          <div class="menu-toolbar">
+            <div id="category-tabs" class="category-tabs" role="group" aria-label="Filtrar por categoria"></div>
+            <div class="menu-search">
+              <label for="menu-search-input" class="sr-only">Buscar no cardápio</label>
+              <input
+                id="menu-search-input"
+                type="search"
+                placeholder="Buscar Ninho, empadão, sonho..."
+                autocomplete="off"
+              />
+            </div>
+          </div>
+
+          <p id="menu-count" class="menu-status-line" aria-live="polite"></p>
+          <div id="menu-grid" class="menu-list"></div>
+
+          <div class="menu-delivery-note">
+            <p>
+              <strong>Retirada gratuita</strong> na Casa Rosa em cerca de 30 minutos, ou
+              <strong>delivery</strong> em Conceição do Jacuípe de R$ 6,00 a R$ 7,00. Aceitamos
+              dinheiro, cartão de crédito e débito na entrega.
+            </p>
+            <a
+              class="btn btn-cocoa btn-sm"
+              href="https://delivery.yooga.app/aninhamillycake"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Abrir cardápio no Yooga
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Custom Orders Composer -->
+      <section id="encomendas" class="section">
+        <div class="container order-layout">
+          <div>
+            <div class="section-head" style="margin-bottom: 1.25rem">
+              <div>
+                <h2>Encomende para sua comemoração</h2>
+                <p>
+                  Monte sua ideia abaixo e envie direto para o nosso WhatsApp com tudo organizado
+                  para agilizarmos o orçamento e a reserva da data.
+                </p>
+              </div>
+            </div>
+            <ul id="pillars-list" class="pillars-list"></ul>
+          </div>
+
+          <div class="composer-card">
+            <form id="order-composer-form" class="composer-form">
+              <div class="field-row">
+                <div class="field">
+                  <label for="order-type">O que você quer encomendar?</label>
+                  <select id="order-type" name="type"></select>
+                </div>
+                <div class="field">
+                  <label for="order-size">Tamanho ou porção</label>
+                  <select id="order-size" name="size"></select>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="order-flavor">Sabor ou recheio preferido</label>
+                  <select id="order-flavor" name="flavor"></select>
+                </div>
+                <div class="field">
+                  <label for="order-delivery">Como prefere receber?</label>
+                  <select id="order-delivery" name="deliveryMode"></select>
+                </div>
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="order-date">Data desejada</label>
+                  <input id="order-date" name="date" type="date" />
+                </div>
+                <div class="field">
+                  <label for="order-name">Seu nome</label>
+                  <input
+                    id="order-name"
+                    name="customerName"
+                    type="text"
+                    placeholder="Ex.: Mariana"
+                    autocomplete="name"
+                  />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="order-notes">Tema, cores ou recado especial (opcional)</label>
+                <textarea
+                  id="order-notes"
+                  name="notes"
+                  placeholder="Ex.: Bolo floral rosa e dourado, frase no topo, alergia ou horário preferido..."
+                ></textarea>
+              </div>
+
+              <div class="message-preview">
+                <span class="message-preview-label">Prévia da mensagem para o WhatsApp</span>
+                <pre id="order-message-preview"></pre>
+              </div>
+
+              <div class="composer-actions">
+                <a
+                  id="send-whatsapp-btn"
+                  class="btn btn-primary"
+                  href="https://wa.me/5575981045406"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Enviar pedido no WhatsApp
+                </a>
+                <button id="copy-message-btn" class="btn btn-secondary" type="button">
+                  Copiar mensagem
+                </button>
+              </div>
+              <div id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visit Casa Rosa -->
+      <section id="visite" class="section section-blush">
+        <div class="container visit-grid">
+          <div>
+            <div class="section-head" style="margin-bottom: 1.15rem">
+              <div>
+                <h2>Venha conhecer a Casa Rosa</h2>
+                <p>
+                  Nossa confeitaria física no Centro de Conceição do Jacuípe nasceu do sonho da
+                  Aninha e da Milly de unir receitas afetivas, vitrine sempre cheia e um ambiente
+                  acolhedor para reunir quem você ama.
+                </p>
+              </div>
+            </div>
+
+            <p style="margin: 0; color: var(--cacau); font-weight: 600">
+              Av. Getúlio Vargas, 4ª travessa, 05 — Centro, Conceição do Jacuípe (BA)
+            </p>
+
+            <table class="schedule-table" aria-label="Horário de funcionamento">
+              <tbody id="schedule-tbody"></tbody>
+            </table>
+
+            <div class="visit-actions">
+              <a
+                class="btn btn-cocoa"
+                href="https://www.google.com/maps/search/?api=1&query=Av.+Get%C3%BAlio+Vargas,+Conceicao+do+Jacuipe+-+BA"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Como chegar no mapa
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://www.instagram.com/aninhamillycake/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Seguir @aninhamillycake
+              </a>
+            </div>
+          </div>
+
+          <div class="visit-card">
+            <h3>Entrega em Conceição do Jacuípe</h3>
+            <p>
+              Pedidos do cardápio diário saem direto da nossa cozinha para sua casa pelo Yooga, ou
+              você pode retirar sem taxa na loja.
+            </p>
+            <table class="zones-table" aria-label="Taxas de entrega por bairro">
+              <tbody id="zones-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">
+              <img
+                src="https://cdn-production.yooga.com.br/642e5ccc0529bbc1d7a0625803b1f200.jpeg"
+                alt="Aninha e Milly Confeitaria"
+                width="54"
+                height="54"
+              />
+              <div>
+                <strong>Aninha &amp; Milly Confeitaria</strong>
+                <p>O sabor que abraça, o carinho que fica!</p>
+              </div>
+            </div>
+            <p>Av. Getúlio Vargas, 4ª travessa, 05 — Centro, Conceição do Jacuípe, BA</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Horários</h3>
+            <ul class="footer-links">
+              <li>Terça a Sábado: 13h às 19h</li>
+              <li>Domingo: 12h às 19h</li>
+              <li>Segunda-feira: Fechado</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Canais oficiais</h3>
+            <ul class="footer-links">
+              <li>
+                <a
+                  href="https://delivery.yooga.app/aninhamillycake"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Delivery no Yooga
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.instagram.com/aninhamillycake/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Instagram @aninhamillycake
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://wa.me/5575981045406"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp (75) 98104-5406
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>Aninha &amp; Milly Confeitaria — Casa Rosa</span>
+          <span>Bolos, doces e salgados feitos artesanalmente em Conceição do Jacuípe</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Product / Highlight Lightbox Modal -->
+    <div id="preview-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-dialog">
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <div class="modal-top">
+            <h3 id="modal-title"></h3>
+            <button id="modal-close" class="modal-close" type="button" aria-label="Fechar visualização">
+              ×
+            </button>
+          </div>
+          <p id="modal-price" class="modal-price"></p>
+          <p id="modal-desc" class="modal-desc"></p>
+          <a
+            id="modal-cta"
+            class="btn btn-primary"
+            href="https://delivery.yooga.app/aninhamillycake"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Pedir no Yooga
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
